@@ -33,8 +33,16 @@ flowchart BT
         E3[Safeguarding: Household stability prevents <br> youth exploitation and hazardous labor]
     end
 
-    %% ULTIMATE GOAL
+    %% 6. ULTIMATE GOAL
     UG{ULTIMATE GOAL: <br> Sustained climate resilience and <br> poverty reduction despite <br> escalating climate hazards}
+
+    %% 7. NATIONAL PRIORITIES (Macro Alignment)
+    subgraph National [Alignment with National Government Priorities]
+        direction TB
+        NP1[Philippine Development Plan <br> Expanding financial inclusion & <br> reducing the 98% protection gap]
+        NP2[National Climate Change Action Plan <br> Ensuring human security, food security, <br> & local adaptive capacity]
+        NP3[NDRRMC & Anticipatory Action Bill <br> Institutionalizing pre-disaster financial <br> mechanisms over reactive relief]
+    end
 
     %% CAUSAL LINKS (Bottom-Up)
     I1 --> O1
@@ -56,6 +64,11 @@ flowchart BT
     E2 --> UG
     E3 --> UG
 
+    %% Links to National Priorities
+    UG --> NP1
+    UG --> NP2
+    UG --> NP3
+
     %% STYLING FOR GITHUB (Positive / Growth Colors)
     style UG fill:#27ae60,stroke:#1e8449,stroke-width:3px,color:#fff,text-align:center
     style CO fill:#2980b9,stroke:#1f618d,stroke-width:3px,color:#fff,text-align:center
@@ -63,3 +76,7 @@ flowchart BT
     style Outputs fill:#ebf5fb,stroke:#3498db,stroke-width:2px
     style Outcomes fill:#fef9e7,stroke:#f1c40f,stroke-width:2px
     style Impacts fill:#f4ecf7,stroke:#9b59b6,stroke-width:2px
+    style National fill:#fdfefe,stroke:#34495e,stroke-width:2px,stroke-dasharray: 5 5
+    style NP1 fill:#e8f8f5,stroke:#1abc9c,stroke-width:2px
+    style NP2 fill:#e8f8f5,stroke:#1abc9c,stroke-width:2px
+    style NP3 fill:#e8f8f5,stroke:#1abc9c,stroke-width:2px
