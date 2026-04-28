@@ -45,9 +45,11 @@ flowchart TD
     %% --- NATIONAL ALIGNMENT ---
     subgraph National [Alignment with National Government Priorities]
         direction TB
-        NP1[PDP: Expanding financial inclusion]
-        NP2[NCCAP: Ensuring human & food security]
+        NP1[PDP: Expanding financial inclusion. Outcome 1 Climate and disaster risk resilience of communities and institutions increased]
+        NP2[NAP: Priority Sectors: Livelihoods, Health and Food Security]
         NP3[NDRRMC: Shift to Anticipatory Action]
+        NP4[DSWD: Shock Responsive Social Protection]
+
     end
 
     %% --- CAUSAL LINKS ACROSS THE TREES ---
@@ -89,3 +91,5 @@ flowchart TD
     style NP1 fill:#e8f8f5,stroke:#1abc9c,stroke-width:2px
     style NP2 fill:#e8f8f5,stroke:#1abc9c,stroke-width:2px
     style NP3 fill:#e8f8f5,stroke:#1abc9c,stroke-width:2px
+    style NP4 fill:#e8f8f5,stroke:#1abc9c,stroke-width:2px
+
