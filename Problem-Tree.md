@@ -3,48 +3,58 @@
 ```mermaid
 graph TD
     %% Consequences (The Branches)
-    subgraph Consequences [CONSEQUENCES: The Branches]
+    subgraph Branches [CONSEQUENCES: The Impact]
         C1[98% Protection Gap]
-        C2[Destructive Coping Mechanisms<br>Asset Selling & Predatory Loans]
+        C2[Asset Liquidation & Debt]
         C3[Entrenched Poverty Cycle]
     end
 
     %% Core Problem (The Trunk)
-    Core{{"CORE PROBLEM: THE TRUNK<br/>Systemic exclusion of the ultra-poor from<br/>rapid parametric insurance safety nets"}}
+    Core{{"CORE PROBLEM<br/>The ultra-poor are systematically excluded from<br/>rapid financial safety nets like parametric insurance"}}
 
-    %% Root Causes (The Roots)
-    subgraph Roots [ROOT CAUSES: The Roots]
+    %% Interconnected Roots (The Base)
+    subgraph Roots [ROOT CAUSES: Structural Barriers]
         direction TB
-        
-        subgraph Micro [MICRO: Individuals]
-            M1[Severe Affordability<br/>Subsistence living]
-            M2[Low Literacy & Trust<br/>Trigger misunderstanding]
-            M3[Documentation Deficit<br/>No formal IDs/Titles]
-            M4[Digital Divide<br/>e-Wallet navigation]
+
+        subgraph Macro [MACRO: Policy & Governance]
+            P1[Admin Bottlenecks]
+            P2[Procurement Law RA 9184]
+            P3[Siloed Social Programs]
         end
 
-        subgraph Meso [MESO: Markets]
-            S1[Capacity Gap<br/>Rural bank technical lag]
-            S2[Basis Risk<br/>Payout/Damage mismatch]
-            S3[High Setup Costs<br/>Data & Modeling]
-            S4[Last-Mile Barriers<br/>Lack of intermediaries]
+        subgraph Meso [MESO: Markets & Institutions]
+            S1[High Basis Risk]
+            S2[Market Setup Costs]
+            S3[Capacity Gaps]
         end
 
-        subgraph Macro [MACRO: Policy]
-            P1[Admin Bottlenecks<br/>Vague JMC rules]
-            P2[Procurement Laws<br/>RA 9184 restrictions]
-            P3[Policy Silos<br/>Siloed 4Ps vs. DRF]
+        subgraph Micro [MICRO: Households]
+            M1[Severe Affordability]
+            M2[Digital Divide]
+            M3[Low Trust/Literacy]
         end
+
+        %% Interconnected Bridges (The Connective Tissue)
+        Bridge1{{Macro-Meso Bridge}}
+        Bridge2{{Meso-Micro Bridge}}
+        Bridge3{{Macro-Micro Bridge}}
+
+        %% Connections between Levels
+        Macro --- Bridge1 --- Meso
+        Meso --- Bridge2 --- Micro
+        Macro --- Bridge3 --- Micro
     end
 
-    %% Connections
-    Micro --- Roots
-    Meso --- Roots
-    Macro --- Roots
+    %% Main Flow
     Roots --- Core
-    Core --- Consequences
+    Core --- Branches
 
     %% Styling
-    style Core fill:#f96,stroke:#333,stroke-width:4px
-    style Consequences fill:#d4edda,stroke:#28a745
-    style Roots fill:#fff3cd,stroke:#ffc107
+    style Core fill:#f96,stroke:#333,stroke-width:3px
+    style Branches fill:#e1f5fe,stroke:#01579b
+    style Macro fill:#fff3e0,stroke:#e65100
+    style Meso fill:#f3e5f5,stroke:#4a148c
+    style Micro fill:#f1f8e9,stroke:#1b5e20
+    style Bridge1 fill:#fff,stroke-dasharray: 5 5
+    style Bridge2 fill:#fff,stroke-dasharray: 5 5
+    style Bridge3 fill:#fff,stroke-dasharray: 5 5
